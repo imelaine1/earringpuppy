@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2027 · 单耳环小狗的月历手帐</title>
+  <meta name="description" content="2027 · 单耳环小狗的月历手帐：十二张手绘月历，十二篇淡淡的小日记。">
+  <meta name="theme-color" content="#f4efe4">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f4efe4'/%3E%3Cpath d='M20 30c-1-9 0-14 3-17 3 3 5 7 6 11 2-1 4-1 6 0 1-4 3-8 6-11 3 3 4 8 3 17 3 5 2 12-2 16-4 4-14 4-18 0-4-4-5-11-2-16z' fill='none' stroke='%2335312b' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/%3E%3Ccircle cx='18' cy='30' r='3' fill='none' stroke='%2335312b' stroke-width='2.4'/%3E%3Ccircle cx='27' cy='36' r='2' fill='%2335312b'/%3E%3Ccircle cx='37' cy='36' r='2' fill='%2335312b'/%3E%3Cpath d='M29.5 42c1.6 1.6 3.4 1.6 5 0' fill='none' stroke='%2335312b' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preload" as="image" href="assets/cover.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-view="cover">
+  <div class="wash wash-a" aria-hidden="true"></div>
+  <div class="wash wash-b" aria-hidden="true"></div>
+
+  <!-- 1. 首页｜单耳环小狗的 2027 -->
+  <section class="cover" id="cover" aria-label="封面">
+    <div class="cover-inner">
+      <h1 class="cover-title"><span class="cover-title-year">2027</span><span class="cover-title-dot">·</span><span class="cover-title-main">单耳环小狗的月历手帐</span></h1>
+      <figure class="cover-sheet">
+        <img src="assets/cover.jpg" alt="封面插画：小狗举着望远镜藏在叶片与藤蔓之间，上方写着 2027，角落有一只小羊">
+      </figure>
+      <p class="cover-motto">淡淡的，就会顺顺的</p>
+      <button class="pill-btn primary cover-btn" id="openBookBtn" type="button"><span class="btn-label">翻开手帐</span></button>
+    </div>
+  </section>
+
+  <!-- 手帐主体 -->
+  <div class="app" id="app" hidden>
+    <header class="site-header">
+      <div class="brand">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <path d="M14 22c-1.3-7.5-.6-12.6 2.4-16 2.6 2.6 4.4 6.2 5.4 10.4 1.6-.8 3.4-.8 5 0 1-4.2 2.8-7.8 5.4-10.4 3 3.4 3.7 8.5 2.4 16 2.6 4.4 2 10-1.6 13.8-4 4.2-12.4 4.2-16.4 0-3.6-3.8-4.2-9.4-1.6-13.8z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="12.6" cy="23.2" r="2.6" fill="none" stroke="currentColor" stroke-width="2" />
+          <circle cx="19.5" cy="27.5" r="1.6" fill="currentColor"/>
+          <circle cx="28.5" cy="27.5" r="1.6" fill="currentColor"/>
+          <path d="M22 33.2c1.3 1.3 2.7 1.3 4 0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+        <div class="brand-text">
+          <h1 class="brand-title">单耳环小狗的月历手帐</h1>
+          <p class="brand-sub">2027</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <span class="actions-detail">
+          <button class="pill-btn" id="playBtn" type="button" aria-pressed="false">
+            <svg class="ic ic-play" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M8.2 5.4c-.2-.8.6-1.3 1.3-.9l8.5 5.8c.6.4.6 1.2 0 1.6l-8.5 5.8c-.7.4-1.5-.1-1.3-.9z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+            <svg class="ic ic-pause" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M9 6.3v11.4M15 5.8v12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+            <span class="btn-label">自动翻阅</span>
+          </button>
+          <button class="pill-btn primary" id="backBtn" type="button"><span class="btn-label">返回手帐</span></button>
+        </span>
+      </div>
+    </header>
+
+    <!-- 手帐目录：十二张照片贴纸 + 愿望信箱 -->
+    <main class="book" id="bookView">
+      <nav class="book-tabs" id="bookTabs" aria-label="手帐目录">
+        <button class="book-tab is-active" type="button" data-tab="journal" aria-current="true">月历手帐</button>
+        <button class="book-tab" type="button" data-tab="wishes">故事信箱</button>
+        <button class="book-tab" type="button" data-tab="wishes-wall">故事墙</button>
+      </nav>
+      <section class="journal" id="journal" aria-labelledby="journalTitle">
+        <header class="journal-head">
+          <h2 class="journal-title" id="journalTitle">小狗的一年</h2>
+          <p class="journal-sub">点开看看它在新的一年准备做些什么！</p>
+        </header>
+        <div class="photo-grid" id="photoGrid"></div>
+      </section>
+
+      <!-- 3. 故事信箱｜小狗的故事信箱 -->
+      <section class="wishes" id="wishes" aria-labelledby="wishesTitle">
+        <div class="wishes-inner">
+          <header class="wishes-head">
+            <div class="wishes-heading">
+              <svg class="wishes-mailbox" viewBox="0 0 64 64" aria-hidden="true">
+                <g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M27 40.5c.5 5.8.3 11.4-.5 17.2"/>
+                  <path d="M20 57.8c4.8-.7 9.8-.7 14.6 0"/>
+                  <path d="M13.8 38.8c-.3-4.1-.3-8.5 0-12.4.3-5.8 4.4-10.2 10.4-10.4l13.6-.3c6.2-.1 10.8 4.4 11.1 10.5.2 4.1.3 8.4.2 12.4 0 1.5-1.1 2.7-2.6 2.8-10.9.9-21.8.9-32.7.1-1.5-.1-2.6-1.2-2.6-2.7z" transform="rotate(-2 32 32)"/>
+                  <path d="M21.8 25.2c5.8-.8 12.4-.9 20.6-.4"/>
+                  <path d="M50.6 24.6V12.4"/>
+                  <path d="M50.6 12.5c2.5-.3 4.5.2 6.3 1.6-1.8 1.5-3.6 2.3-6 2.4"/>
+                  <path d="M15.6 31.8c.3-7 1.4-11.6 4.4-14.6" stroke-width="1.5" opacity="0.35"/>
+                  <path d="M20.6 44.6c7.3-.6 15.4-.6 23.2.1" stroke-width="1.5" opacity="0.4"/>
+                </g>
+              </svg>
+              <h2 class="wishes-title" id="wishesTitle">小狗的故事信箱</h2>
+            </div>
+            <p class="wishes-sub">分享一件今年发生在你身上的小事吧！</p>
+          </header>
+          <div class="wishes-layout">
+            <div class="wish-stage">
+              <form class="wish-form" id="wishForm" autocomplete="off">
+                <div class="wish-paper" id="wishPaper">
+                  <label class="sr-only" for="wishText">在这里写下你的故事</label>
+                  <textarea id="wishText" maxlength="200" rows="6" placeholder="在这里写下你的故事……" required></textarea>
+                  <div class="wish-sign-row">
+                    <label class="wish-sign-label" for="wishName">署名：</label>
+                    <input id="wishName" type="text" maxlength="12" placeholder="写下你的名字">
+                    <span class="wish-sign-hint">（可以匿名）</span>
+                  </div>
+                  <div class="wish-submit-row">
+                    <span class="wish-count" id="wishCount">0 / 200</span>
+                    <button class="pill-btn primary wish-submit" id="wishSubmitBtn" type="submit"><span class="btn-label">投进信箱</span></button>
+                  </div>
+                  <p class="wish-status" id="wishStatus" role="status" aria-live="polite"></p>
+                </div>
+              </form>
+              <div class="wish-receipt" id="wishReceipt" hidden aria-live="polite">
+                <div class="receipt-paper">
+                  <span class="receipt-tape" aria-hidden="true"></span>
+                  <div class="receipt-top">
+                    <div class="receipt-stamp">
+                      <span class="receipt-stamp-main">已收到</span>
+                      <span class="receipt-stamp-sub">小狗收</span>
+                    </div>
+                    <div class="receipt-photo">
+                      <img class="receipt-dog" src="assets/dog-mailbag.png" alt="背着小邮包的小狗收下了你的愿望">
+                    </div>
+                  </div>
+                  <div class="receipt-body">
+                    <p class="receipt-text" id="receiptText"></p>
+                    <p class="receipt-sign" id="receiptSign"></p>
+                  </div>
+                  <p class="receipt-note">小狗把故事收进邮包啦，已经贴在故事墙上了。</p>
+                  <div class="receipt-foot">
+                    <button class="pill-btn" id="wishAgainBtn" type="button"><span class="btn-label">再写一张</span></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. 故事墙｜大家的 2027 -->
+      <section class="wall-section" id="wishes-wall" aria-labelledby="wallTitle">
+        <div class="wall-inner">
+          <header class="wall-head">
+            <h2 class="wall-title" id="wallTitle">故事墙</h2>
+            <p class="wall-sub">路过的人分享的小故事，都贴在这里。</p>
+          </header>
+          <div class="wish-wall" id="wishWall" aria-live="polite"></div>
+          <p class="wall-total" id="wishTotal"></p>
+        </div>
+      </section>
+    </main>
+
+    <!-- 当月详情 -->
+    <main class="detail" id="detailView" hidden>
+      <section class="stage" aria-label="月历详情">
+        <section class="visual" aria-label="月历插画">
+          <div class="visual-inner">
+            <button class="nav-arrow prev" id="prevBtn" type="button" aria-label="上一个月">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M19 12H5m0 0 6-6m-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <figure class="sheet" id="sheet" tabindex="0" role="button" aria-label="放大查看：一月，公园野餐">
+              <img id="mainImage" src="assets/jan.jpg" alt="一月：小狗坐在公园草地上的野餐垫上，身边放着野餐篮，小鸟停在篮边" width="2480" height="3508">
+              <figcaption class="sheet-tag"><span id="sheetMonthZh">一月</span></figcaption>
+            </figure>
+            <button class="nav-arrow next" id="nextBtn" type="button" aria-label="下一个月">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M19 12H5m0 0 6-6m-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+        </section>
+
+        <section class="diary" id="diary" aria-live="polite">
+          <div class="diary-page">
+            <span class="diary-tape" aria-hidden="true"></span>
+            <div class="diary-top" data-reveal>
+              <span class="diary-date" id="diaryDate">2027.01</span>
+              <span class="diary-weather" id="diaryWeather">晴，有风</span>
+            </div>
+            <h2 class="diary-month" id="storyMonthZh" data-reveal>一月</h2>
+            <h3 class="diary-title" id="storyTitle" data-reveal>公园野餐</h3>
+            <p class="diary-text" id="storyText" data-reveal>在公园的草地上铺一块小垫子，带着小篮子野餐。风慢慢吹过来，草地痒痒的，小鸟也来篮子上占了个位置。</p>
+            <div class="diary-lyric" id="diaryLyric" data-reveal hidden>
+              <span class="lyric-note" aria-hidden="true">♪</span>
+              <p class="lyric-jp" id="lyricJp"></p>
+              <p class="lyric-zh" id="lyricZh"></p>
+            </div>
+            <p class="diary-sign" data-reveal>—— 单耳环小狗</p>
+          </div>
+        </section>
+      </section>
+
+      <nav class="timeline" aria-label="月份导航">
+        <div class="timeline-track" id="timelineTrack"></div>
+      </nav>
+    </main>
+
+    <footer class="site-footer">淡淡的，就会顺顺的</footer>
+  </div>
+
+  <!-- 背景音乐：把歌曲文件放到 assets/kaerimichi.mp3 后会出现播放按钮 -->
+  <audio id="bgm" loop preload="metadata">
+    <source src="assets/kaerimichi.mp3" type="audio/mpeg">
+    <source src="assets/kaerimichi.m4a" type="audio/mp4">
+  </audio>
+  <button class="music-btn" id="musicBtn" type="button" hidden aria-pressed="false" aria-label="播放背景音乐：かえりみち（归途） - himi" title="かえりみち（归途）- himi · 点击播放，按住可拖动">
+    <span class="music-note" aria-hidden="true">♪</span>
+  </button>
+
+  <!-- 大图查看 -->
+  <div class="modal lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="放大查看" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <button class="icon-btn lb-close" id="lightboxClose" type="button" aria-label="关闭">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <button class="lb-arrow lb-prev" id="lbPrev" type="button" aria-label="上一个月">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M19 12H5m0 0 6-6m-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <img class="lightbox-img" id="lightboxImg" src="assets/jan.jpg" alt="">
+    <button class="lb-arrow lb-next" id="lbNext" type="button" aria-label="下一个月">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M19 12H5m0 0 6-6m-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <p class="lightbox-cap" id="lightboxCap"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
