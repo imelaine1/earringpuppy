@@ -30,7 +30,7 @@
       title: '公园野餐',
       text: '在公园的草地上铺一块小垫子，带着小篮子野餐。风慢慢吹过来，草地痒痒的，小鸟也来篮子上占了个位置。',
       alt: '一月：小狗坐在公园草地上的野餐垫上，身边放着野餐篮，小鸟停在篮边',
-      img: 'jan.jpg',
+      img: 'assets/jan.jpg',
     },
     {
       slug: 'feb', en: 'FEB', zh: '二月', short: '2月', season: '冬', accent: '#b85c52',
@@ -38,7 +38,7 @@
       title: '新年的午睡',
       text: '贴好福字，厨房里飘出饭菜香。裹着毯子在沙发上睡着了，醒来时，茶还是温的，饺子还热着。',
       alt: '二月：小狗裹着毯子在沙发上睡着，墙上贴着福字，桌上有茶和点心',
-      img: 'feb.jpg',
+      img: 'assets/feb.jpg',
     },
     {
       slug: 'mar', en: 'MAR', zh: '三月', short: '3月', season: '春', accent: '#c9758b',
@@ -46,7 +46,7 @@
       title: '樱花树下',
       text: '三月是赏樱的季节。花瓣一片片从树梢飘下来，小鸟在枝头歪着脑袋看。光是站在树下，就能感受到淡淡的幸福。',
       alt: '三月：樱花树下花瓣纷飞，小鸟停在枝头，小狗拎着小布袋站在树下抬头看',
-      img: 'mar.jpg',
+      img: 'assets/mar.jpg',
     },
     {
       slug: 'apr', en: 'APR', zh: '四月', short: '4月', season: '春', accent: '#6f9a5f',
@@ -54,7 +54,7 @@
       title: '一局棋',
       text: '趴在桌前下棋，三个不倒翁小人在一旁观战。它们怎么推都不肯倒，倒是把棋盘上的棋子看得一愣一愣的。',
       alt: '四月：小狗趴在桌前下棋，桌上摆着棋盘和茶壶，旁边站着三个不倒翁小人',
-      img: 'apr.jpg',
+      img: 'assets/apr.jpg',
     },
     {
       slug: 'may', en: 'MAY', zh: '五月', short: '5月', season: '春', accent: '#8f9a3a',
@@ -62,7 +62,7 @@
       title: '下厨',
       text: '系上围裙，锅里的汤咕嘟咕嘟，炒锅冒着热气。五月的一天，从认真做一顿饭开始。',
       alt: '五月：小狗系着围裙在厨房炒菜，灶上炖着汤，旁边是电饭煲',
-      img: 'may.jpg',
+      img: 'assets/may.jpg',
     },
     {
       slug: 'jun', en: 'JUN', zh: '六月', short: '6月', season: '夏', accent: '#3f8a77',
@@ -70,7 +70,7 @@
       title: '长椅上读书',
       text: '一眨眼过去半年了，时间过得真快。为了以后能吃更多好吃的，还是要认真赚钱才行。',
       alt: '六月：小狗坐在松树下的长椅上看书，椅背上的小鸟喊着 Work hard，旁边小桌上有咖啡',
-      img: 'jun.jpg',
+      img: 'assets/jun.jpg',
     },
     {
       slug: 'jul', en: 'JUL', zh: '七月', short: '7月', season: '夏', accent: '#c2921f',
@@ -78,7 +78,7 @@
       title: '农场的白菜',
       text: '在农场的小菜园里种白菜。太阳很大，提着小水壶一棵一棵地慢慢浇。城市里忙忙碌碌，偶尔回到自然里，连风都是温柔的。',
       alt: '七月：太阳下，戴草帽的小狗在农场的小菜园里给白菜浇水，蝴蝶在一旁飞',
-      img: 'jul.jpg',
+      img: 'assets/jul.jpg',
     },
     {
       slug: 'aug', en: 'AUG', zh: '八月', short: '8月', season: '夏', accent: '#bf8232',
@@ -86,7 +86,7 @@
       title: '公园里的萨克斯',
       text: '在秋天的公园里吹萨克斯，音符一片片飘出来，是银杏叶的形状。风一吹，满地都是金黄色的旋律。',
       alt: '八月：小狗在秋天的公园里吹萨克斯，飘出的音符是银杏叶的形状',
-      img: 'aug.jpg',
+      img: 'assets/aug.jpg',
     },
     {
       slug: 'sep', en: 'SEP', zh: '九月', short: '9月', season: '秋', accent: '#b85f3e',
@@ -98,7 +98,7 @@
         zh: '轻微地听到 欢笑声和风吹拂的声响',
       },
       alt: '九月：小狗站在舞台上抱着吉他唱歌，麦克风前飘着音符，旁边写着日文歌词',
-      img: 'sep.jpg',
+      img: 'assets/sep.jpg',
     },
     {
       slug: 'oct', en: 'OCT', zh: '十月', short: '10月', season: '秋', accent: '#9a6a3c',
@@ -106,7 +106,7 @@
       title: '面包出炉',
       text: '叮——烤箱里的面包出炉了。满屋子都是麦香，连头顶也顶着一只刚烤好的。',
       alt: '十月：小狗戴着面包形状的帽子，端着烤盘，烤箱里烤着面包，架子上摆着面包',
-      img: 'oct.jpg',
+      img: 'assets/oct.jpg',
     },
     {
       slug: 'nov', en: 'NOV', zh: '十一月', short: '11月', season: '秋', accent: '#a8627f',
@@ -114,7 +114,7 @@
       title: '生日',
       text: '戴上生日帽，点上蜡烛。气球飘得高高的，礼物在椅子上堆成小山，小鸟在一旁等着唱生日歌。',
       alt: '十一月：小狗戴着生日帽，面前是插着蜡烛的小蛋糕，周围飘着气球，椅子上堆着礼物',
-      img: 'nov.jpg',
+      img: 'assets/nov.jpg',
     },
     {
       slug: 'dec', en: 'DEC', zh: '十二月', short: '12月', season: '冬', accent: '#7467a0',
@@ -122,7 +122,7 @@
       title: '织围巾',
       text: '窗外飘着雪，圣诞树亮着灯。窝在沙发里织围巾，线团滚了一地，袜子里藏着一整晚的好梦。',
       alt: '十二月：小狗窝在沙发上织围巾，线团散在地上，窗外是雪中的圣诞树',
-      img: 'dec.jpg',
+      img: 'assets/dec.jpg',
     },
   ];
 

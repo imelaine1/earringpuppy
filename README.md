@@ -137,8 +137,10 @@ notify pgrst, 'reload schema';
 index.html      页面结构
 style.css       样式与响应式
 script.js       月份数据、手帐日记文案与全部交互
-assets/         12 张按月命名的插画、封面插画、抠出的手绘线稿（背邮包小狗）
+assets/         12 张按月命名的插画、封面插画、背邮包小狗线稿、背景音乐
 ```
+
+上传 GitHub 时请把 `assets` 文件夹整体一起上传（保持文件夹结构）。
 
 字体使用系统自带的「手札体 Hannotate SC / 翩翩体 HanziPen SC / 娃娃体 Wawati SC」（macOS 与 iOS 自带），
 其他平台回退到楷体。想在 Windows/Android 也保持手写感，可以再接入在线中文手写字体。
