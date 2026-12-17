@@ -7,7 +7,7 @@
   <meta name="description" content="2027 · 单耳环小狗的月历手帐：十二张手绘月历，十二篇淡淡的小日记。">
   <meta name="theme-color" content="#f4efe4">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f4efe4'/%3E%3Cpath d='M20 30c-1-9 0-14 3-17 3 3 5 7 6 11 2-1 4-1 6 0 1-4 3-8 6-11 3 3 4 8 3 17 3 5 2 12-2 16-4 4-14 4-18 0-4-4-5-11-2-16z' fill='none' stroke='%2335312b' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/%3E%3Ccircle cx='18' cy='30' r='3' fill='none' stroke='%2335312b' stroke-width='2.4'/%3E%3Ccircle cx='27' cy='36' r='2' fill='%2335312b'/%3E%3Ccircle cx='37' cy='36' r='2' fill='%2335312b'/%3E%3Cpath d='M29.5 42c1.6 1.6 3.4 1.6 5 0' fill='none' stroke='%2335312b' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E">
-  <link rel="preload" as="image" href="assets/cover.jpg">
+  <link rel="preload" as="image" href="cover.jpg">
   <link rel="stylesheet" href="style.css">
 </head>
 <body data-view="cover">
@@ -19,7 +19,7 @@
     <div class="cover-inner">
       <h1 class="cover-title"><span class="cover-title-year">2027</span><span class="cover-title-dot">·</span><span class="cover-title-main">单耳环小狗的月历手帐</span></h1>
       <figure class="cover-sheet">
-        <img src="assets/cover.jpg" alt="封面插画：小狗举着望远镜藏在叶片与藤蔓之间，上方写着 2027，角落有一只小羊">
+        <img src="cover.jpg" alt="封面插画：小狗举着望远镜藏在叶片与藤蔓之间，上方写着 2027，角落有一只小羊">
       </figure>
       <p class="cover-motto">淡淡的，就会顺顺的</p>
       <button class="pill-btn primary cover-btn" id="openBookBtn" type="button"><span class="btn-label">翻开手帐</span></button>
@@ -117,7 +117,7 @@
                       <span class="receipt-stamp-sub">小狗收</span>
                     </div>
                     <div class="receipt-photo">
-                      <img class="receipt-dog" src="assets/dog-mailbag.png" alt="背着小邮包的小狗收下了你的愿望">
+                      <img class="receipt-dog" src="dog-mailbag.png" alt="背着小邮包的小狗收下了你的愿望">
                     </div>
                   </div>
                   <div class="receipt-body">
@@ -157,7 +157,7 @@
               <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M19 12H5m0 0 6-6m-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </button>
             <figure class="sheet" id="sheet" tabindex="0" role="button" aria-label="放大查看：一月，公园野餐">
-              <img id="mainImage" src="assets/jan.jpg" alt="一月：小狗坐在公园草地上的野餐垫上，身边放着野餐篮，小鸟停在篮边" width="2480" height="3508">
+              <img id="mainImage" src="jan.jpg" alt="一月：小狗坐在公园草地上的野餐垫上，身边放着野餐篮，小鸟停在篮边" width="2480" height="3508">
               <figcaption class="sheet-tag"><span id="sheetMonthZh">一月</span></figcaption>
             </figure>
             <button class="nav-arrow next" id="nextBtn" type="button" aria-label="下一个月">
@@ -194,10 +194,10 @@
     <footer class="site-footer">淡淡的，就会顺顺的</footer>
   </div>
 
-  <!-- 背景音乐：把歌曲文件放到 assets/kaerimichi.mp3 后会出现播放按钮 -->
+  <!-- 背景音乐：把歌曲文件放到 kaerimichi.mp3 后会出现播放按钮 -->
   <audio id="bgm" loop preload="metadata">
-    <source src="assets/kaerimichi.mp3" type="audio/mpeg">
-    <source src="assets/kaerimichi.m4a" type="audio/mp4">
+    <source src="kaerimichi.mp3" type="audio/mpeg">
+    <source src="kaerimichi.m4a" type="audio/mp4">
   </audio>
   <button class="music-btn" id="musicBtn" type="button" hidden aria-pressed="false" aria-label="播放背景音乐：かえりみち（归途） - himi" title="かえりみち（归途）- himi · 点击播放，按住可拖动">
     <span class="music-note" aria-hidden="true">♪</span>
@@ -212,7 +212,7 @@
     <button class="lb-arrow lb-prev" id="lbPrev" type="button" aria-label="上一个月">
       <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M19 12H5m0 0 6-6m-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
     </button>
-    <img class="lightbox-img" id="lightboxImg" src="assets/jan.jpg" alt="">
+    <img class="lightbox-img" id="lightboxImg" src="jan.jpg" alt="">
     <button class="lb-arrow lb-next" id="lbNext" type="button" aria-label="下一个月">
       <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M19 12H5m0 0 6-6m-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
     </button>
